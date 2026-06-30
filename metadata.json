@@ -1,0 +1,6 @@
+{
+  "name": "RDR2 Map Explorer",
+  "description": "A 3D terrain environment explorer with heightmap and texture import, fly camera, and realistic lighting, scaled to mimic large open worlds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
